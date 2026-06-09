@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - The Scarlet Fork</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="Logo" onerror="this.style.display='none'">
+                <span>The Scarlet Fork</span>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="order.html">Order Now</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <p class="section-label">What We Serve</p>
+        <h1>Our Menu</h1>
+    </section>
+
+    <div class="menu-section">
+
+        <h2 class="category-title">Burgers</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <div class="menu-card-img">
+                    <img src="images/classic burger.jpg" alt="Classic Burger" onerror="this.parentElement.innerHTML='<div class=food-emoji>🍔</div>'">
+                </div>
+                <div class="menu-card-body">
+                    <h3>Classic Burger</h3>
+                    <p>Beef patty, lettuce, tomato, cheese</p>
+                    <span class="price">Rs. 350</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-card-img">
+                    <img src="images/zinger burger.jpg" alt="Zinger Burger" onerror="this.parentElement.innerHTML='<div class=food-emoji>🔥</div>'">
+                </div>
+                <div class="menu-card-body">
+                    <h3>Zinger Burger</h3>
+                    <p>Crispy chicken, spicy sauce, coleslaw</p>
+                    <span class="price">Rs. 450</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-card-img">
+                    <img src="images/cheese-burger.jpg" alt="Cheese Burger" onerror="this.parentElement.innerHTML='<div class=food-emoji>🧀</div>'">
+                </div>
+                <div class="menu-card-body">
+                    <h3>Double Cheese Burger</h3>
+                    <p>Double patty, double cheese, pickles</p>
+                    <span class="price">Rs. 550</span>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="category-title">Sides</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <div class="menu-card-img">
+                    <img src="images/fries.jpg" alt="Fries" onerror="this.parentElement.innerHTML='<div class=food-emoji>🍟</div>'">
+                </div>
+                <div class="menu-card-body">
+                    <h3>French Fries</h3>
+                    <p>Crispy golden fries with ketchup</p>
+                    <span class="price">Rs. 200</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-card-img">
+                    <img src="images/nuggets.jpg" alt="Nuggets" onerror="this.parentElement.innerHTML='<div class=food-emoji>🌭</div>'">
+                </div>
+                <div class="menu-card-body">
+                    <h3>Chicken Nuggets</h3>
+                    <p>6 pcs crispy nuggets with dip</p>
+                    <span class="price">Rs. 300</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-card-img">
+                    <img src="images/coleslaw.jpg" alt="Coleslaw" onerror="this.parentElement.innerHTML='<div class=food-emoji>🥗</div>'">
+                </div>
+                <div class="menu-card-body">
+                    <h3>Coleslaw</h3>
+                    <p>Fresh creamy coleslaw</p>
+                    <span class="price">Rs. 150</span>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="category-title">Drinks</h2>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <div class="menu-card-img">
+                    <img src="images/cold-drink.jpg" alt="Cold Drink" onerror="this.parentElement.innerHTML='<div class=food-emoji>🥤</div>'">
+                </div>
+                <div class="menu-card-body">
+                    <h3>Cold Drink</h3>
+                    <p>Pepsi, 7Up, Mirinda</p>
+                    <span class="price">Rs. 100</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-card-img">
+                    <img src="images/juice.jpg" alt="Juice" onerror="this.parentElement.innerHTML='<div class=food-emoji>🧃</div>'">
+                </div>
+                <div class="menu-card-body">
+                    <h3>Fresh Juice</h3>
+                    <p>Orange or mango juice</p>
+                    <span class="price">Rs. 150</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-card-img">
+                    <img src="images/milkshake.jpg" alt="Milkshake" onerror="this.parentElement.innerHTML='<div class=food-emoji>🍦</div>'">
+                </div>
+                <div class="menu-card-body">
+                    <h3>Milkshake</h3>
+                    <p>Chocolate, vanilla, strawberry</p>
+                    <span class="price">Rs. 250</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>The Scarlet Fork</h3>
+                <p>Premium fast food experience of Faisalabad.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="order.html">Order Now</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p><i class="fas fa-phone"></i> +92 300 1234567</p>
+                <p><i class="fas fa-envelope"></i> info@thescarletfork.pk</p>
+                <p><i class="fas fa-map-marker-alt"></i> Main Boulevard, Faisalabad</p>
+                <p><i class="fas fa-clock"></i> 11 AM – 01 AM Daily</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 The Scarlet Fork. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

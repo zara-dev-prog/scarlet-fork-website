@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - The Scarlet Fork</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="Logo" onerror="this.style.display='none'">
+                <span>The Scarlet Fork</span>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="order.html">Order Now</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <p class="section-label">Get In Touch</p>
+        <h1>Contact Us</h1>
+    </section>
+
+    <div class="contact-section">
+
+        <div class="contact-info">
+            <h2>Find Us</h2>
+
+            <div class="info-card">
+                <div class="icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div>
+                    <h3>Address</h3>
+                    <p>Main Boulevard, Faisalabad, Pakistan</p>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <div class="icon"><i class="fas fa-phone"></i></div>
+                <div>
+                    <h3>Phone</h3>
+                    <p>+92 300 1234567</p>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <div class="icon"><i class="fas fa-envelope"></i></div>
+                <div>
+                    <h3>Email</h3>
+                    <p>info@thescarletfork.pk</p>
+                </div>
+            </div>
+
+            <div class="info-card">
+                <div class="icon"><i class="fas fa-clock"></i></div>
+                <div>
+                    <h3>Hours</h3>
+                    <p>Monday – Sunday<br>11:00 AM – 01:00 AM</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-form-box">
+            <h2>Send a Message</h2>
+            <input type="text" id="c-name" placeholder="Your Name" />
+            <input type="email" id="c-email" placeholder="Email Address" />
+            <input type="text" id="c-subject" placeholder="Subject" />
+            <textarea id="c-message" placeholder="Your message..." rows="5"></textarea>
+            <button class="btn-order" onclick="sendMessage()">Send Message →</button>
+            <div id="contact-msg" class="order-msg"></div>
+        </div>
+
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>The Scarlet Fork</h3>
+                <p>Premium fast food experience in Faisalabad.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="order.html">Order Now</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p><i class="fas fa-phone"></i> +92 300 1234567</p>
+                <p><i class="fas fa-envelope"></i> info@thescarletfork.pk</p>
+                <p><i class="fas fa-map-marker-alt"></i> Main Boulevard, Faisalabad</p>
+                <p><i class="fas fa-clock"></i> 11 AM – 01 AM Daily</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 The Scarlet Fork. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

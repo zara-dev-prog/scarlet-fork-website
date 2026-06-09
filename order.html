@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Now - The Scarlet Fork</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="Logo" onerror="this.style.display='none'">
+                <span>The Scarlet Fork</span>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="order.html">Order Now</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <p class="section-label">Fast & Easy</p>
+        <h1>Place Your Order</h1>
+    </section>
+
+    <div class="order-section">
+
+        <div class="order-items">
+            <h2>Select Items</h2>
+
+            <div class="order-card">
+                <div class="order-info">
+                    <span class="order-emoji">🍔</span>
+                    <div>
+                        <h3>Classic Burger</h3>
+                        <span class="price">Rs. 350</span>
+                    </div>
+                </div>
+                <div class="quantity-control">
+                    <button onclick="changeQty('classic', -1)">−</button>
+                    <span id="classic">0</span>
+                    <button onclick="changeQty('classic', 1)">+</button>
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-info">
+                    <span class="order-emoji">🔥</span>
+                    <div>
+                        <h3>Zinger Burger</h3>
+                        <span class="price">Rs. 450</span>
+                    </div>
+                </div>
+                <div class="quantity-control">
+                    <button onclick="changeQty('zinger', -1)">−</button>
+                    <span id="zinger">0</span>
+                    <button onclick="changeQty('zinger', 1)">+</button>
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-info">
+                    <span class="order-emoji">🧀</span>
+                    <div>
+                        <h3>Double Cheese Burger</h3>
+                        <span class="price">Rs. 550</span>
+                    </div>
+                </div>
+                <div class="quantity-control">
+                    <button onclick="changeQty('cheese', -1)">−</button>
+                    <span id="cheese">0</span>
+                    <button onclick="changeQty('cheese', 1)">+</button>
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-info">
+                    <span class="order-emoji">🍟</span>
+                    <div>
+                        <h3>French Fries</h3>
+                        <span class="price">Rs. 200</span>
+                    </div>
+                </div>
+                <div class="quantity-control">
+                    <button onclick="changeQty('fries', -1)">−</button>
+                    <span id="fries">0</span>
+                    <button onclick="changeQty('fries', 1)">+</button>
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-info">
+                    <span class="order-emoji">🌭</span>
+                    <div>
+                        <h3>Chicken Nuggets</h3>
+                        <span class="price">Rs. 300</span>
+                    </div>
+                </div>
+                <div class="quantity-control">
+                    <button onclick="changeQty('nuggets', -1)">−</button>
+                    <span id="nuggets">0</span>
+                    <button onclick="changeQty('nuggets', 1)">+</button>
+                </div>
+            </div>
+
+            <div class="order-card">
+                <div class="order-info">
+                    <span class="order-emoji">🥤</span>
+                    <div>
+                        <h3>Cold Drink</h3>
+                        <span class="price">Rs. 100</span>
+                    </div>
+                </div>
+                <div class="quantity-control">
+                    <button onclick="changeQty('drink', -1)">−</button>
+                    <span id="drink">0</span>
+                    <button onclick="changeQty('drink', 1)">+</button>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="order-form-box">
+            <h2>Your Details</h2>
+            <input type="text" id="name" placeholder="Full Name" />
+            <input type="tel" id="phone" placeholder="Phone Number" />
+            <textarea id="address" placeholder="Delivery Address" rows="3"></textarea>
+            <div class="order-total">
+                <span>Total</span>
+                <span id="total-price">Rs. 0</span>
+            </div>
+            <button class="btn-order" onclick="placeOrder()">Place Order →</button>
+            <div id="order-msg" class="order-msg"></div>
+        </div>
+
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h3>The Scarlet Fork</h3>
+                <p>Premium fast food experience in Faisalabad.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="order.html">Order Now</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p><i class="fas fa-phone"></i> +92 300 1234567</p>
+                <p><i class="fas fa-envelope"></i> info@thescarletfork.pk</p>
+                <p><i class="fas fa-map-marker-alt"></i> Main Boulevard, Faisalabad</p>
+                <p><i class="fas fa-clock"></i> 11 AM – 01 AM Daily</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 The Scarlet Fork. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
